@@ -49,7 +49,7 @@
 [![Theory PDF](https://img.shields.io/badge/📘_THEORY_PDF-Learn_the_Math-E53935?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](assets/Credit_Card_Segmentation_Theory.pdf)
 [![Video](https://img.shields.io/badge/▶️_VIDEO_EXPLANATION-Watch_Walkthrough-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/YOUR_VIDEO_ID)
 
-[![Dataset](https://img.shields.io/badge/🗂️_DATASET-Kaggle_CC_GENERAL-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/arjunbhasin2013/ccdata)
+[![Dataset](https://img.shields.io/badge/🗂️_DATASET-Kaggle_CC_GENERAL-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://github.com/jeelprajapati0606/Credit-Card-Customer-Segmentation/blob/main/Customer%20Segmentation/CC%20GENERAL.csv)
 [![Report Bug](https://img.shields.io/badge/🐛_REPORT-Bug-555555?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jeelprajapati0606/Credit-Card-Customer-Segmentation/issues)
 [![Star Repo](https://img.shields.io/badge/⭐_STAR-This_Repo-FF5A5F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jeelprajapati0606/Credit-Card-Customer-Segmentation)
 
